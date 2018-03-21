@@ -22,3 +22,10 @@ Then run:
 
 ### Method 2: RVM
 
+Follow the [RVM installation instructions](https://rvm.io/rvm/install), installing the GPG keys and then the stable version of RVM:
+
+    curl -sSL https://get.rvm.io | bash -s stable
+
+Read the message at the end of the RVM install about loading RVM in your environment if you are going to proceed immediately to install Ruby. (If you're going to logout and return later, you don't need to do that.)
+
+See the RVM documentation about [installing Rubies](https://rvm.io/rubies/installing). The dependencies are already installed, so you can ignore the section on "autolibs".
