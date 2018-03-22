@@ -34,7 +34,7 @@ See the RVM documentation about [installing Rubies](https://rvm.io/rubies/instal
 
 You will probably want to create a gemset:
 
-    rvm gemset create ingest --default
+    rvm gemset create ingest
 
 Then you can install the gem in the usual way:
 
