@@ -36,6 +36,10 @@ You will probably want to create a gemset:
 
     rvm gemset create ingest
 
+To use your newly created gemset and make it the default for the version of Ruby you installed:
+
+    rvm use 2.4.1@ingest --default # substitute the version of Ruby you installed if different from 2.4.1
+
 Then you can install the gem in the usual way:
 
     gem install ddr-ingesttools
